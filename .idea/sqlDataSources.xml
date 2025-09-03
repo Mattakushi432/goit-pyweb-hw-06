@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DdlMappings">
+    <mapping uuid="9493482f-1acf-4375-97a9-3e640a6457fe" name="SQLite Mapping">
+      <data-sources db="cc3b5193-d3c0-469c-8a01-db188182a235" ddl="63b124ed-a7c4-432b-b5d2-c40a4373f597" />
+      <scope>
+        <node kind="database" negative="1" />
+      </scope>
+    </mapping>
+  </component>
+  <component name="SqlDataSourceStorage">
+    <option name="dataSources">
+      <list>
+        <State>
+          <option name="id" value="63b124ed-a7c4-432b-b5d2-c40a4373f597" />
+          <option name="name" value="SQLite (DDL)" />
+          <option name="dbmsName" value="SQLITE" />
+          <option name="urls">
+            <array>
+              <option value="file://$PROJECT_DIR$/create_db.sql" />
+              <option value="file://$PROJECT_DIR$/query_1.sql" />
+              <option value="file://$PROJECT_DIR$/query_2.sql" />
+              <option value="file://$PROJECT_DIR$/query_3.sql" />
+              <option value="file://$PROJECT_DIR$/query_4.sql" />
+              <option value="file://$PROJECT_DIR$/query_5.sql" />
+              <option value="file://$PROJECT_DIR$/query_6.sql" />
+              <option value="file://$PROJECT_DIR$/query_7.sql" />
+              <option value="file://$PROJECT_DIR$/query_8.sql" />
+              <option value="file://$PROJECT_DIR$/query_9.sql" />
+              <option value="file://$PROJECT_DIR$/query_10.sql" />
+              <option value="file://$PROJECT_DIR$/query_11.sql" />
+              <option value="file://$PROJECT_DIR$/query_12.sql" />
+            </array>
+          </option>
+          <option name="outLayout" value="File per object by schema.groovy" />
+        </State>
+      </list>
+    </option>
+  </component>
+</project>
